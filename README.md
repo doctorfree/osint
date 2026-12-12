@@ -171,6 +171,11 @@ records to find contact information on a person by name, street address, phone
 number, email addresses, date of birth, business name, IP address, vehicle VIN
 number or social network ID.
 
+[UserSearch](https://usersearch.com/) brings username, email and phone research
+and premium OSINT data from multiple providers into one platform, with cases
+and reporting. Some username checks need no account; full access requires an
+account and premium data is paid.
+
 ### ImgOps
 
 [ImgOps](https://imgops.com) is an image operations meta-tool that combines all
